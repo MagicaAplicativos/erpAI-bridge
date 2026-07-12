@@ -1,0 +1,19 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Configurações e Segredos (NUNCA envie o .env)
+.env
+.idea/
+.vscode/
+
+# Logs
+*.log
